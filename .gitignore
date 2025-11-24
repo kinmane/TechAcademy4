@@ -1,0 +1,36 @@
+# Dependências e arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# Configurações locais
+config/config.local.php
+
+# Uploads
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Cache e temporários
+tmp/
+temp/
+cache/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Composer (se usar no futuro)
+vendor/
+composer.lock
+
+# Node modules (se usar no futuro)
+node_modules/
+package-lock.json
+
+# Arquivos de ambiente
+.env
+.env.local
